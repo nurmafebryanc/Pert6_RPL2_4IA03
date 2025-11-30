@@ -1,0 +1,1 @@
+Pada RPL2 dibuat implementasi konsep Aspect-Oriented Programming (AOP) dan Dependency Injection (DI) pada sebuah project Java yang menggunakan Spring Framework dan Hibernate sebagai ORM (Object Relational Mapping).
